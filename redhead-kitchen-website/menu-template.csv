@@ -1,0 +1,8 @@
+id,section,name,order_name,description,price,unit,step,photo,tag,featured,available
+chuck,smoked,Pulled Beef Chuck Roll,Smoked Pulled Beef Chuck Roll Prime,"Smoked prime chuck. Tender, juicy, full of smoky flavor.",75,kg,0.5,assets/pulled-beef.jpg,,no,yes
+brisket,smoked,"Brisket Slices, Texas Style",Smoked Brisket Slices Texas Style Prime,Smoked prime brisket. Juicy and rich in flavor.,85,kg,0.5,assets/brisket.jpg,SIGNATURE,no,yes
+ribs,smoked,Short Ribs (3 Bones),Smoked Short Ribs (3 Bones),"Fall-off-the-bone tenderness, deep smoky taste.",110,piece,1,assets/short-ribs.jpg,,no,yes
+lamb,smoked,Lamb Shoulder,Smoked Shoulder Lamb,Smoked low & slow for unbeatable tenderness.,110,piece,1,assets/lamb-shoulder.jpg,,no,yes
+ribeye,raw,Ribeye Steak,Ribeye Steak USDA Prime,"USDA Prime. Rich marbling, exceptional tenderness.",85,kg,0.5,assets/ribeye.jpg,,no,yes
+tomahawk,raw,Tomahawk,Tomahawk USDA Prime,"USDA Prime. Impressive cut, intense flavor.",75,kg,0.5,assets/tomahawk.jpg,,no,yes
+wagyu,raw,Miyazaki A5 Japanese Wagyu,Miyazaki A5 Japanese Wagyu,Unmatched marbling. Seared over charcoal in the Josper.,350,kg,0.35,assets/wagyu.jpg,THE ULTIMATE LUXURY,yes,yes
